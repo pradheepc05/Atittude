@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attitude Menswear | Chidambaram</title>
+    <meta name="description" content="Attitude Menswear - Bold Fashion in Chidambaram. 10 Years of Excellence.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Anton', 'sans-serif'],
+                        body: ['Oswald', 'sans-serif'],
+                    },
+                    colors: {
+                        cyber: {
+                            yellow: '#FFD700', /* Industrial Gold */
+                            black: '#050505',
+                            dark: '#121212',
+                        }
+                    },
+                    backgroundImage: {
+                        'stripe-pattern': "repeating-linear-gradient(45deg, #000, #000 10px, #FFD700 10px, #FFD700 20px)",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #000; }
+        ::-webkit-scrollbar-thumb { background: #FFD700; }
+
+        /* Text Effects */
+        .text-stroke-black { -webkit-text-stroke: 2px black; color: transparent; }
+        .text-stroke-yellow { -webkit-text-stroke: 1px #FFD700; color: transparent; }
+
+        /* Marquee */
+        .marquee-container { overflow: hidden; white-space: nowrap; }
+        .marquee-content { display: inline-block; animation: marquee 20s linear infinite; }
+        @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+        /* Animations */
+        .reveal { opacity: 0; transform: translateY(20px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        
+        /* Modal Animation */
+        .modal-enter { opacity: 0; transform: scale(0.95); }
+        .modal-enter-active { opacity: 1; transform: scale(1); transition: all 0.3s ease-out; }
+        .modal-exit { opacity: 1; transform: scale(1); }
+        .modal-exit-active { opacity: 0; transform: scale(0.95); transition: all 0.2s ease-in; }
+    </style>
+</head>
+<body class="bg-cyber-black text-white font-body overflow-x-hidden selection:bg-cyber-yellow selection:text-black">
+
+    <!-- TOP BAR -->
+    <div class="bg-cyber-yellow text-black py-2 px-4 flex justify-between items-center text-xs font-bold uppercase tracking-widest sticky top-0 z-50 shadow-lg">
+        <div class="flex items-center gap-2">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+            <span>10 Years in Business</span>
+        </div>
+        <div id="top-status" class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-black animate-pulse"></span>
+            <span>Checking Status...</span>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="relative min-h-[85vh] flex flex-col justify-center items-center bg-cyber-yellow text-black overflow-hidden pt-10 pb-20">
+        <div class="absolute inset-0 opacity-5 bg-[url('https://www.transparenttextures.com/patterns/concrete-wall.png')]"></div>
+        <div class="absolute top-0 right-0 w-32 h-32 bg-stripe-pattern opacity-20"></div>
+        <div class="absolute bottom-0 left-0 w-32 h-32 bg-stripe-pattern opacity-20"></div>
+
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <div class="reveal inline-block border-2 border-black px-4 py-1 mb-6 font-bold tracking-[0.3em] text-sm uppercase bg-black text-cyber-yellow transform -rotate-2">
+                Chidambaram
+            </div>
+            <h1 class="reveal delay-100 font-display text-7xl md:text-[10rem] leading-[0.85] uppercase tracking-tight mb-2">
+                Attitude
+            </h1>
+            <h2 class="reveal delay-200 font-display text-6xl md:text-[8rem] leading-[0.85] uppercase tracking-tight text-stroke-black opacity-80 mb-8">
+                Menswear
+            </h2>
+            <p class="reveal delay-200 font-bold text-lg max-w-xs mx-auto mb-10 leading-relaxed border-t-2 border-b-2 border-black py-4">
+                The Ultimate Men's Showroom in Annamalai Nagar. Bold Styles for Bold Men.
+            </p>
+            <div class="reveal delay-200 flex flex-col gap-4 w-full max-w-xs mx-auto">
+                <a href="#shop" class="bg-black text-cyber-yellow px-8 py-4 font-bold text-xl uppercase tracking-wider hover:bg-white hover:text-black transition-colors shadow-[4px_4px_0px_rgba(255,255,255,0.2)]">
+                    Shop The Vibe
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-0 w-full bg-black text-cyber-yellow py-3 border-t-4 border-white transform rotate-0">
+            <div class="marquee-container">
+                <div class="marquee-content text-lg font-bold uppercase tracking-widest">
+                    ★ New Arrivals ★ Streetwear ★ Formal ★ Casual ★ Accessories ★ Attitude Menswear ★ Order via WhatsApp ★
+                    ★ New Arrivals ★ Streetwear ★ Formal ★ Casual ★ Accessories ★ Attitude Menswear ★ Order via WhatsApp ★
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SHOP SECTION (10 ITEMS GRID) -->
+    <section id="shop" class="bg-cyber-dark py-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="reveal font-display text-5xl md:text-7xl uppercase text-white tracking-tighter mb-4">
+                    Latest <span class="text-cyber-yellow">Drops</span>
+                </h2>
+                <p class="text-gray-400 font-mono text-sm uppercase tracking-widest">Premium Quality | Best Prices</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4">
+                
+                <!-- Product 1 -->
+                <div class="reveal group bg-black border border-white/10 hover:border-cyber-yellow transition-colors overflow-hidden">
+                    <div class="relative h-[250px] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-2 right-2 bg-cyber-yellow text-black text-xs font-bold px-2 py-1 uppercase">New</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-display text-xl uppercase mb-1">Urban Tee</h3>
+                        <p class="text-gray-400 text-sm mb-2">Oversized Cotton Fit</p>
+                        <p class="text-cyber-yellow font-bold text-lg mb-3">₹799</p>
+                        <button onclick="openOrderModal('Urban Oversized Tee', '799')" class="w-full bg-white/10 hover:bg-cyber-yellow hover:text-black text-white font-bold py-2 uppercase text-sm tracking-wider transition-colors border border-white/20">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="reveal delay-100 group bg-black border border-white/10 hover:border-cyber-yellow transition-colors overflow-hidden">
+                    <div class="relative h-[250px] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1542272454315-4c01d7abdf4a?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-display text-xl uppercase mb-1">Ripped Denim</h3>
+                        <p class="text-gray-400 text-sm mb-2">Slim Fit Black</p>
+                        <p class="text-cyber-yellow font-bold text-lg mb-3">₹1,299</p>
+                        <button onclick="openOrderModal('Slim Fit Black Jeans', '1299')" class="w-full bg-white/10 hover:bg-cyber-yellow hover:text-black text-white font-bold py-2 uppercase text-sm tracking-wider transition-colors border border-white/20">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="reveal delay-200 group bg-black border border-white/10 hover:border-cyber-yellow transition-colors overflow-hidden">
+                    <div class="relative h-[250px] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-display text-xl uppercase mb-1">Check Shirt</h3>
+                        <p class="text-gray-400 text-sm mb-2">Vintage Flannel</p>
+                        <p class="text-cyber-yellow font-bold text-lg mb-3">₹999</p>
+                        <button onclick="openOrderModal('Vintage Check Shirt', '999')" class="w-full bg-white/10 hover:bg-cyber-yellow hover:text-black text-white font-bold py-2 uppercase text-sm tracking-wider transition-colors border border-white/20">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="reveal group bg-black border border-white/10 hover:border-cyber-yellow transition-colors overflow-hidden">
+                    <div class="relative h-[250px] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-2 right-2 bg-red-600 text-white text-xs font-bold px-2 py-1 uppercase">Hot</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-display text-xl uppercase mb-1">Cargo Pants</h3>
+                        <p class="text-gray-400 text-sm mb-2">Olive Green 6-Pocket</p>
+                        <p class="text-cyber-yellow font-bold text-lg mb-3">₹1,499</p>
+                        <button onclick="openOrderModal('Olive Cargo Pants', '1499')" class="w-full bg-white/10 hover:bg-cyber-yellow hover:text-black text-white font-bold py-2 uppercase text-sm tracking-wider transition-colors border border-white/20">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 5 (Street Hoodie - Updated Image) -->
+                <div class="reveal delay-100 group bg-black border border-white/10 hover:border-cyber-yellow transition-colors overflow-hidden">
+                    <div class="relative h-[250px] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1509942774463-acf339cf87d5?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-display text-xl uppercase mb-1">Street Hoodie</h3>
+                        <p class="text-gray-400 text-sm mb-2">Graphic Print</p>
+                        <p class="text-cyber-yellow font-bold text-lg mb-3">₹1,499</p>
+                        <button onclick="openOrderModal('Streetwear Hoodie', '1499')" class="w-full bg-white/10 hover:bg-cyber-yellow hover:text-black text-white font-bold py-2 uppercase text-sm tracking-wider transition-colors border border-white/20">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="reveal delay-200 group bg-black border border-white/10 hover:border-cyber-yellow transition-colors overflow-hidden">
+                    <div class="relative h-[250px] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-display text-xl uppercase mb-1">Formal Pant</h3>
+                        <p class="text-gray-400 text-sm mb-2">Premium Grey Fit</p>
+                        <p class="text-cyber-yellow font-bold text-lg mb-3">₹1,099</p>
+                        <button onclick="openOrderModal('Formal Grey Trousers', '1099')" class="w-full bg-white/10 hover:bg-cyber-yellow hover:text-black text-white font-bold py-2 uppercase text-sm tracking-wider transition-colors border border-white/20">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="reveal group bg-black border border-white/10 hover:border-cyber-yellow transition-colors overflow-hidden">
+                    <div class="relative h-[250px] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-display text-xl uppercase mb-1">Club Shirt</h3>
+                        <p class="text-gray-400 text-sm mb-2">Floral Party Wear</p>
+                        <p class="text-cyber-yellow font-bold text-lg mb-3">₹1,199</p>
+                        <button onclick="openOrderModal('Floral Party Shirt', '1199')" class="w-full bg-white/10 hover:bg-cyber-yellow hover:text-black text-white font-bold py-2 uppercase text-sm tracking-wider transition-colors border border-white/20">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 8 (Beige Chinos - Updated Image) -->
+                <div class="reveal delay-100 group bg-black border border-white/10 hover:border-cyber-yellow transition-colors overflow-hidden">
+                    <div class="relative h-[250px] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-display text-xl uppercase mb-1">Beige Chinos</h3>
+                        <p class="text-gray-400 text-sm mb-2">Stretch Cotton</p>
+                        <p class="text-cyber-yellow font-bold text-lg mb-3">₹1,099</p>
+                        <button onclick="openOrderModal('Classic Beige Chinos', '1099')" class="w-full bg-white/10 hover:bg-cyber-yellow hover:text-black text-white font-bold py-2 uppercase text-sm tracking-wider transition-colors border border-white/20">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="reveal delay-200 group bg-black border border-white/10 hover:border-cyber-yellow transition-colors overflow-hidden">
+                    <div class="relative h-[250px] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-display text-xl uppercase mb-1">Denim Jacket</h3>
+                        <p class="text-gray-400 text-sm mb-2">Rugged Blue Wash</p>
+                        <p class="text-cyber-yellow font-bold text-lg mb-3">₹1,999</p>
+                        <button onclick="openOrderModal('Denim Jacket', '1999')" class="w-full bg-white/10 hover:bg-cyber-yellow hover:text-black text-white font-bold py-2 uppercase text-sm tracking-wider transition-colors border border-white/20">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 10 -->
+                <div class="reveal group bg-black border border-white/10 hover:border-cyber-yellow transition-colors overflow-hidden">
+                    <div class="relative h-[250px] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-2 right-2 bg-cyber-yellow text-black text-xs font-bold px-2 py-1 uppercase">Best</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-display text-xl uppercase mb-1">White Polo</h3>
+                        <p class="text-gray-400 text-sm mb-2">Essential Classic</p>
+                        <p class="text-cyber-yellow font-bold text-lg mb-3">₹699</p>
+                        <button onclick="openOrderModal('Essential White Polo', '699')" class="w-full bg-white/10 hover:bg-cyber-yellow hover:text-black text-white font-bold py-2 uppercase text-sm tracking-wider transition-colors border border-white/20">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- INFO & LOCATION SECTION -->
+    <section id="location" class="bg-cyber-black text-white py-16 relative border-t border-white/10">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                
+                <div class="reveal border-l-4 border-cyber-yellow pl-6">
+                    <h3 class="font-display text-4xl uppercase mb-2 text-cyber-yellow">Find Us</h3>
+                    <p class="text-gray-400 text-sm uppercase tracking-widest mb-6">Next to Velicham, Near Fly Over</p>
+                    <address class="not-italic text-lg font-light leading-loose mb-8 text-gray-200">
+                        <strong class="text-white font-bold block mb-1">Doss Tailors Building, 1st Floor</strong>
+                        Sivapuri Main Road, West Car Street,<br>
+                        Chidambaram - 608001<br>
+                        Tamil Nadu
+                    </address>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="tel:8148922430" class="flex items-center gap-3 bg-white/10 hover:bg-cyber-yellow hover:text-black px-6 py-3 rounded-sm transition-all border border-white/20">
+                            <i data-lucide="phone" class="w-5 h-5"></i>
+                            <span class="font-bold tracking-wider">Call Now</span>
+                        </a>
+                        <a href="https://maps.google.com/?q=Attitude+Menswear+Chidambaram" target="_blank" class="flex items-center gap-3 bg-white/10 hover:bg-cyber-yellow hover:text-black px-6 py-3 rounded-sm transition-all border border-white/20">
+                            <i data-lucide="navigation" class="w-5 h-5"></i>
+                            <span class="font-bold tracking-wider">Directions</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="reveal delay-100 bg-cyber-dark border border-white/10 p-8 relative">
+                    <div class="absolute top-0 right-0 w-16 h-16 bg-cyber-yellow flex items-center justify-center text-black font-bold text-2xl">
+                        <i data-lucide="clock" class="w-8 h-8"></i>
+                    </div>
+                    <h4 class="font-display text-2xl uppercase mb-6 border-b border-white/10 pb-4">Opening Hours</h4>
+                    <!-- Dynamic Hours generated by JS -->
+                    <div id="hours-list" class="space-y-3 font-mono text-sm">
+                        <!-- Content populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-white py-12 border-t border-gray-800">
+        <div class="container mx-auto px-6 flex flex-col items-center text-center">
+            <h2 class="font-display text-4xl mb-2 text-cyber-yellow">ATTITUDE</h2>
+            <p class="font-mono text-gray-500 text-sm mb-8">MEN'S WEAR SHOWROOM</p>
+            <div class="flex gap-6 mb-8">
+                <a href="https://www.instagram.com/attitude_menswear_chidambaram/" class="hover:text-cyber-yellow transition-colors"><i data-lucide="instagram" class="w-6 h-6"></i></a>
+                <a href="tel:8148922430" class="hover:text-cyber-yellow transition-colors"><i data-lucide="phone" class="w-6 h-6"></i></a>
+            </div>
+            <p class="text-gray-600 text-xs uppercase tracking-widest">© 2024 Attitude Menswear. Chidambaram.</p>
+        </div>
+    </footer>
+
+    <!-- STICKY WHATSAPP CTA -->
+    <a href="https://wa.me/918148922430?text=Hi%20Attitude%20Menswear,%20I'm%20interested%20in%20your%20collection" target="_blank" class="fixed bottom-6 right-6 z-40 bg-cyber-yellow text-black p-4 shadow-[4px_4px_0px_#000] border-2 border-black hover:-translate-y-1 transition-transform flex items-center gap-2 group">
+        <i data-lucide="message-circle" class="w-6 h-6 fill-black"></i>
+        <span class="font-bold uppercase tracking-wider hidden group-hover:inline-block">WhatsApp Us</span>
+    </a>
+
+    <!-- ORDER MODAL (CART STYLE) -->
+    <div id="order-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-black/90 backdrop-blur-sm p-4">
+        <div class="bg-cyber-dark border-2 border-cyber-yellow w-full max-w-sm p-6 relative shadow-[0_0_50px_rgba(255,215,0,0.2)]">
+            <button onclick="closeOrderModal()" class="absolute top-4 right-4 text-gray-500 hover:text-white"><i data-lucide="x" class="w-6 h-6"></i></button>
+            
+            <div class="flex items-center gap-2 mb-6 border-b border-white/10 pb-4">
+                <i data-lucide="shopping-cart" class="text-cyber-yellow w-5 h-5"></i>
+                <h3 class="font-display text-2xl uppercase text-white">Your Cart</h3>
+            </div>
+            
+            <div class="mb-6 space-y-4">
+                <div>
+                    <label class="block text-gray-500 text-xs uppercase tracking-widest mb-1">Item</label>
+                    <div class="font-bold text-xl text-white" id="modal-product-name">Product Name</div>
+                </div>
+                
+                <div>
+                    <label class="block text-gray-500 text-xs uppercase tracking-widest mb-1">Price</label>
+                    <div class="font-bold text-xl text-cyber-yellow" id="modal-product-price">₹0</div>
+                </div>
+
+                <div>
+                    <label class="block text-gray-500 text-xs uppercase tracking-widest mb-3">Size</label>
+                    <div class="flex gap-2">
+                        <button onclick="selectSize(this, 'S')" class="size-btn flex-1 py-3 border border-white/20 hover:border-cyber-yellow hover:text-cyber-yellow font-bold transition-colors text-sm">S</button>
+                        <button onclick="selectSize(this, 'M')" class="size-btn flex-1 py-3 border border-white/20 hover:border-cyber-yellow hover:text-cyber-yellow font-bold transition-colors text-sm">M</button>
+                        <button onclick="selectSize(this, 'L')" class="size-btn flex-1 py-3 border border-white/20 hover:border-cyber-yellow hover:text-cyber-yellow font-bold transition-colors text-sm">L</button>
+                        <button onclick="selectSize(this, 'XL')" class="size-btn flex-1 py-3 border border-white/20 hover:border-cyber-yellow hover:text-cyber-yellow font-bold transition-colors text-sm">XL</button>
+                    </div>
+                    <p id="size-error" class="text-red-500 text-xs mt-2 hidden">Please select a size</p>
+                </div>
+            </div>
+
+            <div class="bg-white/5 p-4 mb-6 rounded border border-white/10">
+                <div class="flex justify-between text-sm mb-1">
+                    <span class="text-gray-400">Subtotal</span>
+                    <span class="text-white" id="modal-subtotal">₹0</span>
+                </div>
+                <div class="flex justify-between text-sm mb-2">
+                    <span class="text-gray-400">Shipping</span>
+                    <span class="text-green-400 font-bold">Free</span>
+                </div>
+                <div class="border-t border-white/10 pt-2 flex justify-between font-bold text-lg">
+                    <span class="text-white">Total</span>
+                    <span class="text-cyber-yellow" id="modal-total">₹0</span>
+                </div>
+            </div>
+            
+            <button onclick="confirmOrder()" class="w-full bg-cyber-yellow text-black font-bold py-4 uppercase tracking-widest hover:bg-white transition-colors flex items-center justify-center gap-2">
+                <i data-lucide="message-circle" class="w-5 h-5"></i> Checkout on WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script>
+        lucide.createIcons();
+
+        // Scroll Animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+        // Store Logic & Dynamic Hours
+        function updateStoreInfo() {
+            const now = new Date();
+            const minutes = now.getHours() * 60 + now.getMinutes();
+            const isOpen = minutes >= 600 && minutes <= 1350; // 10:00 AM - 10:30 PM
+            
+            // Status Badge
+            const statusEl = document.getElementById('top-status');
+            statusEl.innerHTML = isOpen 
+                ? '<span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span> <span class="text-green-500 font-bold">OPEN NOW</span>'
+                : '<span class="w-2 h-2 rounded-full bg-red-500"></span> <span class="text-red-500 font-bold">CLOSED</span>';
+
+            // Dynamic Hours List
+            const days = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
+            const currentDayIndex = now.getDay();
+            const hoursListContainer = document.getElementById('hours-list');
+            let hoursHtml = '';
+
+            // Order days starting from Today
+            for (let i = 0; i < 7; i++) {
+                const dayIndex = (currentDayIndex + i) % 7;
+                const dayName = days[dayIndex];
+                const isToday = i === 0;
+                
+                const dayLabel = isToday ? `${dayName} (Today)` : dayName;
+                const textColor = isToday ? 'text-cyber-yellow font-bold' : 'text-gray-500';
+                
+                hoursHtml += `
+                    <div class="flex justify-between items-center ${textColor}">
+                        <span>${dayLabel}</span>
+                        <span>10:00 am - 10:30 pm</span>
+                    </div>
+                `;
+            }
+            hoursListContainer.innerHTML = hoursHtml;
+        }
+        updateStoreInfo();
+
+        // Modal Logic
+        let currentProduct = '';
+        let currentPrice = '';
+        let currentSize = '';
+
+        function openOrderModal(productName, price) {
+            currentProduct = productName;
+            currentPrice = price;
+            currentSize = '';
+            
+            // Update Modal UI
+            document.getElementById('modal-product-name').textContent = productName;
+            document.getElementById('modal-product-price').textContent = `₹${price}`;
+            document.getElementById('modal-subtotal').textContent = `₹${price}`;
+            document.getElementById('modal-total').textContent = `₹${price}`;
+            
+            document.getElementById('order-modal').classList.remove('hidden');
+            document.querySelectorAll('.size-btn').forEach(btn => {
+                btn.classList.remove('bg-cyber-yellow', 'text-black', 'border-cyber-yellow');
+            });
+            document.getElementById('size-error').classList.add('hidden');
+        }
+
+        function closeOrderModal() {
+            document.getElementById('order-modal').classList.add('hidden');
+        }
+
+        function selectSize(btn, size) {
+            currentSize = size;
+            document.querySelectorAll('.size-btn').forEach(b => {
+                b.classList.remove('bg-cyber-yellow', 'text-black', 'border-cyber-yellow');
+            });
+            btn.classList.add('bg-cyber-yellow', 'text-black', 'border-cyber-yellow');
+            document.getElementById('size-error').classList.add('hidden');
+        }
+
+        function confirmOrder() {
+            if (!currentSize) {
+                document.getElementById('size-error').classList.remove('hidden');
+                return;
+            }
+            const message = `Hi Attitude Menswear, I would like to purchase:\n\n• Item: ${currentProduct}\n• Size: ${currentSize}\n• Price: ₹${currentPrice}\n\nPlease confirm availability.`;
+            const url = `https://wa.me/918148922430?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+            closeOrderModal();
+        }
+    </script>
+</body>
+</html>
